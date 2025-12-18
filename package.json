@@ -1,0 +1,26 @@
+{
+  "name": "pharmacy-website",
+  "version": "1.0.0",
+  "description": "Сайт аптеки 'Пульс' с использованием Less, Grunt и современных веб-технологий",
+  "main": "index.html",
+  "scripts": {
+    "start": "grunt",
+    "build": "grunt less",
+    "serve": "grunt connect watch"
+  },
+  "devDependencies": {
+    "grunt": "^1.5.3",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-watch": "^1.1.0",
+    "grunt-contrib-connect": "^3.0.0"
+  },
+  "keywords": [
+    "pharmacy",
+    "e-commerce",
+    "medical",
+    "shop",
+    "online"
+  ],
+  "author": "Ваше Имя",
+  "license": "MIT"
+}
